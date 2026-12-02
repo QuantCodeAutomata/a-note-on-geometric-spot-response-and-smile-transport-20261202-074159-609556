@@ -1,0 +1,52 @@
+{
+  "paper": "Nakajima (2026), A Note on Geometric Spot Response and Smile Transport",
+  "experiment": "exp_5_atm_jets",
+  "heston": {
+    "model": "heston",
+    "zeta": "sqrt(V)*xi",
+    "beta": "2",
+    "beta_is_universal_2": true,
+    "eta_direct": "xi*(7*rho**2 - 4)/(6*V*rho)",
+    "eta_closed_form": "xi*(7*rho**2 - 4)/(6*V*rho)",
+    "eta_matches_closed_form": true,
+    "static_dynamic_consistency_holds_identically": true,
+    "numeric": {
+      "parameters": {
+        "xi": 0.3,
+        "rho": -0.7,
+        "V0": 0.04
+      },
+      "I": 0.2,
+      "s": -0.2625,
+      "c": -0.21093749999999992,
+      "beta": 2.0,
+      "eta": 1.0178571428571432,
+      "eta_from_consistency_relation": 1.0178571428571432
+    }
+  },
+  "lognormal_variance": {
+    "model": "lognormal_variance",
+    "zeta": "V*xi",
+    "beta": "2",
+    "beta_is_universal_2": true,
+    "eta_direct": "xi*(3*rho**2 - 2)/(3*sqrt(V)*rho)",
+    "eta_closed_form": "xi*(3*rho**2 - 2)/(3*sqrt(V)*rho)",
+    "eta_matches_closed_form": true,
+    "static_dynamic_consistency_holds_identically": true,
+    "numeric": {
+      "parameters": {
+        "xi": 0.5,
+        "rho": -0.5,
+        "V0": 0.04
+      },
+      "I": 0.2,
+      "s": -0.0625,
+      "c": 0.06510416666666666,
+      "beta": 2.0,
+      "eta": 2.083333333333333,
+      "eta_from_consistency_relation": 2.083333333333333
+    }
+  },
+  "beta_universal_across_models": true,
+  "eta_non_universal_across_models": true
+}

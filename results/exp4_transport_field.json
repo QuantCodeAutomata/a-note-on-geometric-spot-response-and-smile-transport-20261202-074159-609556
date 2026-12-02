@@ -1,0 +1,22 @@
+{
+  "paper": "Nakajima (2026), A Note on Geometric Spot Response and Smile Transport",
+  "experiment": "exp_4_transport_field",
+  "heston_reference_point": {
+    "V0": 0.04,
+    "xi": 0.3,
+    "rho": -0.7
+  },
+  "k_grid": {
+    "min": -0.5,
+    "max": 0.5,
+    "n_points": 41
+  },
+  "n_finite_points": 19,
+  "n_total_points": 41,
+  "beta_atm_reference": 2.0,
+  "v0_near_atm_from_right": 2.0398815474600216,
+  "v0_near_atm_from_left": 1.9887174662109777,
+  "v0_min": -5.113082450441434,
+  "v0_max": 9.570431942598635,
+  "v0_is_smooth_away_from_atm": false
+}

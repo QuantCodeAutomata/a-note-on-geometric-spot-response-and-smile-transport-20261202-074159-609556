@@ -1,0 +1,31 @@
+{
+  "paper": "Nakajima (2026), A Note on Geometric Spot Response and Smile Transport",
+  "experiment": "exp_3_hj_expansion",
+  "A2": "1/(2*V)",
+  "A3": "rho*xi/(4*V**2)",
+  "A4": "xi**2*(19*rho**2 - 4)/(96*V**3)",
+  "A2_matches_closed_form_B16": true,
+  "A3_matches_closed_form_B17": true,
+  "A4_matches_closed_form_B18": true,
+  "I": "sqrt(V)",
+  "s": "rho*xi/(4*sqrt(V))",
+  "c": "xi**2*(2 - 5*rho**2)/(24*V**(3/2))",
+  "I_matches_paper_closed_form": true,
+  "s_matches_paper_closed_form": true,
+  "c_matches_paper_closed_form": true,
+  "c_curvature_dependent_form_matches": true,
+  "c_heston_reduction_matches": true,
+  "heston_reference_point": {
+    "V0": 0.04,
+    "xi": 0.3,
+    "rho": -0.7
+  },
+  "numeric_at_reference": {
+    "I": 0.2,
+    "s": -0.2625,
+    "c": -0.21093749999999986,
+    "A2": 12.5,
+    "A3": -32.8125,
+    "A4": 77.78320312499996
+  }
+}

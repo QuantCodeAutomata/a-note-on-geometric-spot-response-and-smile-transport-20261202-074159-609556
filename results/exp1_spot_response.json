@@ -1,0 +1,27 @@
+{
+  "paper": "Nakajima (2026), A Note on Geometric Spot Response and Smile Transport",
+  "experiment": "exp_1_spot_response",
+  "Dx_f_general_carre_du_champ": "rho*xi*Derivative(f(x, V), V) + Derivative(f(x, V), x)",
+  "X_spot_component_x": "1",
+  "X_spot_component_V": "rho*xi",
+  "Dx_x_via_metric_normal_field": "1",
+  "Dx_x_equals_one": true,
+  "metric_normal_matches_carre_du_champ": true,
+  "Dx_explicit_x_coefficient": "1",
+  "Dx_explicit_V_coefficient": "rho*xi",
+  "Dx_explicit_matches_carre_du_champ_direct": true,
+  "rho_zero_reduces_to_partial_x": true,
+  "jet_matching_relations": [
+    "Eq(DxI, beta*s)",
+    "Eq(Dxs, beta*c + eta*s)",
+    "Eq(Dxc, beta*q + 2*c*eta + psi*s)"
+  ],
+  "heston_reference_point": {
+    "V0": 0.04,
+    "xi": 0.3,
+    "rho": -0.7
+  },
+  "Dx_V_coefficient_numeric_at_reference": -0.21,
+  "Dx_V_coefficient_expected_numeric": -0.21,
+  "numeric_matches_within_tolerance": true
+}

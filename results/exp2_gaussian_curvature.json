@@ -1,0 +1,52 @@
+{
+  "paper": "Nakajima (2026), A Note on Geometric Spot Response and Smile Transport",
+  "experiment": "exp_2_gaussian_curvature",
+  "models": {
+    "heston": {
+      "zeta_V": "sqrt(V)*xi",
+      "K_formula_direct": "-xi**2/(2*V)",
+      "K_formula_lambda_form": "-xi**2/(2*V)",
+      "two_forms_agree": true,
+      "lambda_V": "xi/sqrt(V)",
+      "K_numeric_at_V0": -1.125,
+      "V0_used": 0.04,
+      "xi_used": 0.3,
+      "curvature_is_V_independent": false,
+      "sign": "negative"
+    },
+    "lognormal": {
+      "zeta_V": "V*xi",
+      "K_formula_direct": "-xi**2/4",
+      "K_formula_lambda_form": "-xi**2/4",
+      "two_forms_agree": true,
+      "lambda_V": "xi",
+      "K_numeric_at_V0": -0.0625,
+      "V0_used": 0.04,
+      "xi_used": 0.5,
+      "curvature_is_V_independent": true,
+      "sign": "negative"
+    },
+    "const_vol_of_var": {
+      "zeta_V": "xi",
+      "K_formula_direct": "-3*xi**2/(4*V**2)",
+      "K_formula_lambda_form": "-3*xi**2/(4*V**2)",
+      "two_forms_agree": true,
+      "lambda_V": "xi/V",
+      "K_numeric_at_V0": -4.687500000000001,
+      "V0_used": 0.04,
+      "xi_used": 0.1,
+      "curvature_is_V_independent": false,
+      "sign": "negative"
+    }
+  },
+  "heston_closed_form_check": {
+    "formula": "K = -xi^2 / (2V)",
+    "matches": true
+  },
+  "lognormal_closed_form_check": {
+    "formula": "K = -xi^2 / 4",
+    "matches": true
+  },
+  "conformal_flatness_residual_heston": "0",
+  "conformal_flatness_verified": true
+}
