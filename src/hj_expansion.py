@@ -3,10 +3,10 @@ action (Sec. 3.1-3.2 and Appendices B-C of Nakajima 2026).
 
 Custom implementation (paper Eqs. B.11-B.32, Appendix C): the least-action
 power-series recursion for a 2D eikonal/Hamilton-Jacobi equation with a
-quadratic Hamiltonian is specific to this paper's model class; Context7
-confirms SymPy has no dedicated Hamilton-Jacobi solver, so the recursion is
-solved order-by-order directly with SymPy equation solving (`sp.solve`) on
-the coefficients of the power series, exactly mirroring Appendix B/C.
+quadratic Hamiltonian is specific to this paper's model class; SymPy has no
+dedicated Hamilton-Jacobi solver, so the recursion is solved order-by-order
+directly with SymPy equation solving (`sp.solve`) on the coefficients of the
+power series, exactly mirroring Appendix B/C.
 """
 
 from __future__ import annotations

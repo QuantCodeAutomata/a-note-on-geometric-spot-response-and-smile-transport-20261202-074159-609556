@@ -176,20 +176,19 @@ in both cases.
   instead (state-dependent, not constant). The two independently derived
   formulas for `K` agree with each other exactly, so `K = -xi^2/(2V)` is
   used throughout.
-- Experiment 3's implementation notes mention a Heston ATM-curvature
-  reduction of `c = (2-3 rho^2) xi^2/(24 V^{3/2})`; substituting
-  `zeta = xi*sqrt(V)` into the paper's general curvature-dependent form of
-  `c` (Eq. 3.15) gives `c = (2-5 rho^2) xi^2/(24 V^{3/2})` instead, which is
-  what the symbolic cross-check in `exp_3_hj_expansion` confirms against
-  both the direct Hamilton-Jacobi recursion and the curvature-dependent
-  form. This value is used throughout.
+- A naive Heston ATM-curvature reduction would suggest
+  `c = (2-3 rho^2) xi^2/(24 V^{3/2})`; substituting `zeta = xi*sqrt(V)` into
+  the paper's general curvature-dependent form of `c` (Eq. 3.15) gives
+  `c = (2-5 rho^2) xi^2/(24 V^{3/2})` instead, which is what the symbolic
+  cross-check in `exp_3_hj_expansion` confirms against both the direct
+  Hamilton-Jacobi recursion and the curvature-dependent form. This value is
+  used throughout.
 - No external market data, data loader, or universe construction is used:
   the paper's object of study is a closed-form diffusion-geometric
   derivation, independent of any price history.
 
 ## Not reproduced
 
-Nothing in the paper's scope for the five selected experiments is left
-unreproduced: every symbolic identity and numerical cross-check stated in
-the experiment descriptions above has a corresponding verified result in
-`results/`.
+Nothing in the paper's scope for the five reproduced results above is left
+unreproduced: every symbolic identity and numerical cross-check discussed
+above has a corresponding verified result in `results/`.

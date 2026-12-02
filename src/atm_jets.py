@@ -3,9 +3,8 @@
 
 Custom implementation (paper Eqs. 3.18-3.23, 4.1-4.2): the ATM jet algebra
 and the static-dynamic consistency relation are specific results of this
-paper; they are derived directly with SymPy differentiation and algebraic
-simplification, with no packaged equivalent (confirmed via Context7 for
-SymPy, which provides only generic symbolic tools, not this derivation).
+paper, with no packaged equivalent; they are derived directly with SymPy
+differentiation and algebraic simplification.
 """
 
 from __future__ import annotations

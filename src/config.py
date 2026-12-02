@@ -19,9 +19,9 @@ points.
 # --- Heston model parameters (zeta(V) = xi * sqrt(V), b(V) = kappa*(theta-V)) ---
 # Used as the primary numerical example in exp_1 .. exp_5. Values are a
 # standard-order-of-magnitude equity index Heston calibration; the paper does
-# not provide specific numerical examples (uncertainty noted in exp_1..exp_5
-# task descriptions), so these are representative values chosen for
-# verification, not values reported in the paper.
+# not specify numerical parameter values for its model class, so these are
+# representative values chosen for verification, not values reported in the
+# paper.
 HESTON_V0 = 0.04          # current instantaneous variance V, unit: variance (vol^2)
 HESTON_KAPPA = 2.0        # mean-reversion speed of V, unit: 1/year (drift only, does not affect D_x/K/transport)
 HESTON_THETA = 0.04       # long-run variance level, unit: variance (drift only)

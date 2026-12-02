@@ -3,10 +3,10 @@
 
 Custom implementation (paper Eqs. A.1-A.17): the conformal-coordinate
 reduction and Gaussian-curvature formula for a 2D diffusion co-metric are
-specific to this paper and have no packaged equivalent; Context7 confirms
-SymPy's `diffgeom` submodule only provides generic coordinate/metric
-scaffolding, not this model-specific reduction, so the reduction is coded
-directly with SymPy differentiation and simplification.
+specific to this paper and have no packaged equivalent (SymPy's `diffgeom`
+submodule only provides generic coordinate/metric scaffolding, not this
+model-specific reduction), so the reduction is coded directly with SymPy
+differentiation and simplification.
 """
 
 from __future__ import annotations

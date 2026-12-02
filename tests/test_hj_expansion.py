@@ -21,7 +21,8 @@ def test_A2_universal():
 
 def test_heston_least_action_coefficients():
     """For zeta = xi*sqrt(V): A2=1/(2V), A3=rho*xi/(4V^2),
-    A4=(19 rho^2 - 4) xi^2 / (96 V^3) (task's worked Heston example)."""
+    A4=(19 rho^2 - 4) xi^2 / (96 V^3), the Heston specialization of
+    Appendix C's general A2/A3/A4 formulas."""
     zeta = zeta_heston(xi)
     A2, A3, A4 = solve_least_action_coefficients(zeta, V, rho)
     assert sp.simplify(A2 - sp.Rational(1, 2) / V) == 0

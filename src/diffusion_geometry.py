@@ -3,9 +3,9 @@ of Nakajima 2026, "A Note on Geometric Spot Response and Smile Transport").
 
 Custom implementation (paper Eqs. 2.13-2.19, 3.5-3.6): no library exposes the
 carre-du-champ / spot-response-derivative construction for a diffusion
-co-metric, so it is implemented directly with SymPy's symbolic linear algebra
-and differentiation (Matrix.inv, diff), confirmed via Context7 to have no
-dedicated higher-level equivalent in SymPy, skfolio, or arch.
+co-metric; it is implemented directly with SymPy's symbolic linear algebra
+and differentiation (Matrix.inv, diff), which has no dedicated higher-level
+equivalent for this model-specific construction.
 """
 
 from __future__ import annotations
